@@ -18,8 +18,3 @@ npm run dev      # http://localhost:3000, shows the "To add" notes
 npm run build    # production build check
 ```
 
-## Deploy (keeps shreya-sinha.vercel.app)
-
-1. Push this folder to a GitHub repo.
-2. In Vercel, open the existing `shreya-sinha` project, go to Settings, then Git, and connect the new repo.
-3. Turn on Analytics in the Vercel project to see which case studies recruiters open.
